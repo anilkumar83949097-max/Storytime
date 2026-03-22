@@ -1,0 +1,36 @@
+<section id="stories" class="py-20 max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-bold text-center mb-12">मेरी ताज़ा कहानियाँ</h2>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-2xl transition-shadow duration-300 border border-gray-100">
+            <div class="h-48 bg-indigo-100 flex items-center justify-center text-5xl">📖</div>
+            <div class="p-6">
+                <span class="bg-indigo-100 text-indigo-700 text-xs font-bold px-3 py-1 rounded-full uppercase">रहस्य</span>
+                <h3 class="text-xl font-bold mt-3 mb-2">अंधेरी रात का मुसाफ़िर</h3>
+                <p class="text-gray-600 text-sm mb-4">यह कहानी एक ऐसे अजनबी की है जो शहर की गलियों में खो गया था, लेकिन उसे जो मिला वो उसकी सोच से परे था...</p>
+                <a href="#" class="text-indigo-600 font-bold hover:underline">पूरी कहानी पढ़ें →</a>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-2xl transition-shadow duration-300 border border-gray-100">
+            <div class="h-48 bg-purple-100 flex items-center justify-center text-5xl">✍️</div>
+            <div class="p-6">
+                <span class="bg-purple-100 text-purple-700 text-xs font-bold px-3 py-1 rounded-full uppercase">प्रेरणादायक</span>
+                <h3 class="text-xl font-bold mt-3 mb-2">सपनों की उड़ान</h3>
+                <p class="text-gray-600 text-sm mb-4">एक छोटे से गाँव के लड़के की कहानी जिसने अपनी मेहनत के दम पर आसमान की ऊंचाइयों को छुआ।</p>
+                <a href="#" class="text-indigo-600 font-bold hover:underline">पूरी कहानी पढ़ें →</a>
+            </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-2xl transition-shadow duration-300 border border-gray-100">
+            <div class="h-48 bg-pink-100 flex items-center justify-center text-5xl">🎭</div>
+            <div class="p-6">
+                <span class="bg-pink-100 text-pink-700 text-xs font-bold px-3 py-1 rounded-full uppercase">सामाजिक</span>
+                <h3 class="text-xl font-bold mt-3 mb-2">बदलते रिश्ते</h3>
+                <p class="text-gray-600 text-sm mb-4">आज के दौर में इंसानी रिश्तों की कड़वाहट और मिठास के बीच उलझी एक मार्मिक कहानी।</p>
+                <a href="#" class="text-indigo-600 font-bold hover:underline">पूरी कहानी पढ़ें →</a>
+            </div>
+        </div>
+
+    </div>
+</section>
